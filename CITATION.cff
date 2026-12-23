@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the preprint by Xudong Lai and Siyu Liu."
+type: software
+title: "The endpoint for the discrete spherical maximal function in four dimensions: manuscript and Lean proofs"
+authors:
+  - family-names: Lai
+    given-names: Xudong
+  - family-names: Liu
+    given-names: Siyu
+    orcid: "https://orcid.org/0009-0008-3992-4653"
+version: "1.0.0"
+date-released: 2026-12-23
+repository-code: "https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4"
+url: "https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4/releases/tag/v1.0.0"
+preferred-citation:
+  type: unpublished
+  title: "The endpoint for the discrete spherical maximal function in four dimensions"
+  authors:
+    - family-names: Lai
+      given-names: Xudong
+    - family-names: Liu
+      given-names: Siyu
+      orcid: "https://orcid.org/0009-0008-3992-4653"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4/releases/tag/v1.0.0"
