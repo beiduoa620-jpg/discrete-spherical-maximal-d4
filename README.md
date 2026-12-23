@@ -32,4 +32,4 @@ Download the PDF, both source archives and `SHA256SUMS` from the release into on
 
 Xudong Lai and Siyu Liu. *The endpoint for the discrete spherical maximal function in four dimensions*. Preprint, v1.0.0, 2026. [Fixed release](https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff).
 
-Zenodo reserved [10.5281/zenodo.25558432](https://doi.org/10.5281/zenodo.25558432) for this version. The DOI becomes active when Zenodo publishes the archive.
+Zenodo archive for the paper and companion Lean proofs: [doi:10.5281/zenodo.25558432](https://doi.org/10.5281/zenodo.25558432).
